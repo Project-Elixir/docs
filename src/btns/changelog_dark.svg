@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 44" width="196" height="44" role="img" aria-label="Changelog">
+  <rect x="1" y="1" width="194" height="42" rx="21" ry="21" fill="#1A2738" stroke="#314969" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#204D85" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#D3E4FF" d="M14,2H6C4.9,2 4,2.9 4,4V20C4,21.1 4.9,22 6,22H18C19.1,22 20,21.1 20,20V8L14,2ZM16,18H8V16H16V18ZM16,14H8V12H16V14ZM13,9V3.5L18.5,9H13Z" />
+  </g>
+  <text x="115.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#D3E4FF">Changelog</text>
+</svg>

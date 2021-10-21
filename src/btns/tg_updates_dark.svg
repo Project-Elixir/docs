@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 44" width="196" height="44" role="img" aria-label="Telegram Updates">
+  <rect x="1" y="1" width="194" height="42" rx="21" ry="21" fill="#1A2738" stroke="#314969" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#204D85" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#D3E4FF" d="M9.78,18.65L10.06,14.42L17.74,7.5C18.08,7.19 17.67,7.04 17.22,7.31L7.74,13.3L3.64,12C2.76,11.75 2.75,11.14 3.84,10.7L19.81,4.54C20.54,4.21 21.24,4.72 20.96,5.84L18.24,18.65C18.05,19.56 17.5,19.78 16.74,19.36L12.6,16.3L10.61,18.23C10.38,18.46 10.19,18.65 9.78,18.65Z" />
+  </g>
+  <text x="115.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#D3E4FF">Telegram Updates</text>
+</svg>

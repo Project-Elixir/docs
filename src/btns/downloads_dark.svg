@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 44" width="196" height="44" role="img" aria-label="Download Builds">
+  <rect x="1" y="1" width="194" height="42" rx="21" ry="21" fill="#1A2E26" stroke="#315446" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#1E5B42" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#C4F0DA" d="M19,9H15V3H9V9H5L12,16L19,9ZM5,18V20H19V18H5Z" />
+  </g>
+  <text x="115.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#C4F0DA">Download Builds</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 44" width="122" height="44" role="img" aria-label="AOSP">
+  <rect x="1" y="1" width="120" height="42" rx="21" ry="21" fill="#1A2E26" stroke="#315446" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#1E5B42" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#C4F0DA" d="M12,2L14.2,8.8L21,11L14.2,13.2L12,20L9.8,13.2L3,11L9.8,8.8L12,2Z" />
+  </g>
+  <text x="78.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#C4F0DA">AOSP</text>
+</svg>

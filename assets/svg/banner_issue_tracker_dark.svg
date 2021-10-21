@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="192" viewBox="0 0 960 192" role="img" aria-label="Issue Tracker">
+  <defs>
+    <clipPath id="hClip"><rect x="2" y="2" width="956" height="188" rx="28" /></clipPath>
+    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D1716"/><stop offset="100%" stop-color="#241D1B"/>
+    </linearGradient>
+    <linearGradient id="bOut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A2A1D"/><stop offset="100%" stop-color="#5C3423"/>
+    </linearGradient>
+    <linearGradient id="bIn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5E3320"/><stop offset="100%" stop-color="#6E3B24"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#hClip)">
+    <rect x="2" y="2" width="956" height="188" rx="28" fill="url(#hBg)" />
+    <ellipse cx="890" cy="182" rx="86" ry="50" fill="#1B3326" opacity="0.88" />
+    <rect x="652" y="120" width="84" height="36" rx="18" fill="#222E47" opacity="0.86" />
+    <rect x="888" y="26" width="26" height="26" rx="8" fill="#253859" opacity="0.95" />
+    <path d="M706 28 C706 42 712 48 726 48 C712 48 706 54 706 68 C706 54 700 48 686 48 C700 48 706 42 706 28 Z" fill="#1F3D2C" />
+    <g transform="translate(808, 96)">
+      <g fill="url(#bOut)">
+        <circle cx="0" cy="-48" r="19"/><circle cx="24" cy="-41.5" r="19"/><circle cx="41.5" cy="-24" r="19"/>
+        <circle cx="48" cy="0" r="19"/><circle cx="41.5" cy="24" r="19"/><circle cx="24" cy="41.5" r="19"/>
+        <circle cx="0" cy="48" r="19"/><circle cx="-24" cy="41.5" r="19"/><circle cx="-41.5" cy="24" r="19"/>
+        <circle cx="-48" cy="0" r="19"/><circle cx="-41.5" cy="-24" r="19"/><circle cx="-24" cy="-41.5" r="19"/>
+        <circle cx="0" cy="0" r="45"/>
+      </g>
+      <g fill="url(#bIn)">
+        <circle cx="0" cy="-32" r="14"/><circle cx="22.6" cy="-22.6" r="14"/><circle cx="32" cy="0" r="14"/>
+        <circle cx="22.6" cy="22.6" r="14"/><circle cx="0" cy="32" r="14"/><circle cx="-22.6" cy="22.6" r="14"/>
+        <circle cx="-32" cy="0" r="14"/><circle cx="-22.6" cy="-22.6" r="14"/><circle cx="0" cy="0" r="31"/>
+      </g>
+      <g transform="translate(-21, -21) scale(1.75)"><rect x="7.5" y="7" width="9" height="12" rx="4.5" fill="#FFDCC2"/><path d="M9.5 7V5.5a2.5 2.5 0 0 1 5 0V7M4 10h3.5M4 14h3.5M4 18l3.5-1.5M20 10h-3.5M20 14h-3.5M20 18l-3.5-1.5" fill="none" stroke="#FFDCC2" stroke-width="2" stroke-linecap="round"/></g>
+    </g>
+  </g>
+  <rect x="2" y="2" width="956" height="188" rx="28" fill="none" stroke="#3B2F2C" stroke-width="1.5" />
+
+  <rect x="40" y="24" width="243" height="22" rx="11" fill="#4E2E1E" />
+  <text x="161.5" y="38.8" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" fill="#FFD8B8">COMMUNITY SUPPORT · BUG TRACKER</text>
+
+  <text x="40" y="88" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.6" fill="#F4EFF6">Issue Tracker</text>
+  <text x="40" y="117" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#CAC4D0">Official Android 17 bug reports, crash logs &amp; Expressive UI feedback.</text>
+
+  <rect x="40" y="138" width="142.0" height="28" rx="14" fill="#4A2C1D" />
+  <text x="111.0" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFD8B8">Official Builds</text>
+
+  <rect x="192.0" y="138" width="119.2" height="28" rx="14" fill="#233656" />
+  <text x="251.6" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#D5E4FF">Logcat Ready</text>
+
+  <rect x="321.2" y="138" width="104.0" height="28" rx="14" fill="#1E3B2A" />
+  <text x="373.2" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C9EED8">Android 17</text>
+</svg>

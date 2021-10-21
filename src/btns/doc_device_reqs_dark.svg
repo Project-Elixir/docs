@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" width="210" height="44" role="img" aria-label="Device Requirements">
+  <rect x="1" y="1" width="208" height="42" rx="21" ry="21" fill="#1A2E26" stroke="#315446" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#1E5B42" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#C4F0DA" d="M17,1.01L7,1C5.9,1 5,1.9 5,3V21C5,22.1 5.9,23 7,23H17C18.1,23 19,22.1 19,21V3C19,1.9 18.1,1.01 17,1.01ZM17,19H7V5H17V19Z" />
+  </g>
+  <text x="122.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#C4F0DA">Device Requirements</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "latestVersionCode": 28,
+  "latestVersionName": "6.1.0-muzo",
+  "minSdk": 26,
+  "releasedAt": "2026-12-12",
+  "downloadUrl": "https://your-direct-download-link.com/Muzo-6.1.0.apk",
+  "changelog": [
+    "Seamless blended Now Playing UI with glass volume bar",
+    "Authentic synced & plain lyrics from LRCLIB, JioSaavn, NetEase & Lyrics.ovh",
+    "Built-in in-app self-updater with live download progress"
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 44" width="214" height="44" role="img" aria-label="Patreon · Early Access">
+  <rect x="1" y="1" width="212" height="42" rx="21" ry="21" fill="#FCEAE4" stroke="#F2CEC2" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#FCD8CC" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#641E0E" d="M12,21.35L10.55,20.03C5.4,15.36 2,12.28 2,8.5C2,5.42 4.42,3 7.5,3C9.24,3 10.91,3.81 12,5.09C13.09,3.81 14.76,3 16.5,3C19.58,3 22,5.42 22,8.5C22,12.28 18.6,15.36 13.45,20.04L12,21.35Z" />
+  </g>
+  <text x="124.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#641E0E">Patreon · Early Access</text>
+</svg>

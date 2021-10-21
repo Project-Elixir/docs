@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 44" width="224" height="44" role="img" aria-label="Apply for Maintainership">
+  <rect x="1" y="1" width="222" height="42" rx="21" ry="21" fill="#2B243B" stroke="#483C66" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#4F378B" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#EADDFF" d="M19,3H5C3.9,3 3,3.9 3,5V19C3,20.1 3.9,21 5,21H19C20.1,21 21,20.1 21,19V5C21,3.9 20.1,3 19,3ZM14,17H7V15H14V17ZM17,13H7V11H17V13ZM17,9H7V7H17V9Z" />
+  </g>
+  <text x="129.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#EADDFF">Apply for Maintainership</text>
+</svg>

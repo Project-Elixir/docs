@@ -1,0 +1,40 @@
+name: Auto-Regenerate Project Elixir Expressive Branding SVGs
+
+on:
+  push:
+    branches: [json]
+    paths:
+      - 'config/release.json'
+      - 'config/devices.json'
+      - 'scripts/sync_elixir_ecosystem.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout docs (json)
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Regenerate Expressive SVG Banners, Footers & Badges
+        run: python3 scripts/sync_elixir_ecosystem.py --svgs-only
+
+      - name: Commit & Push Updated SVGs
+        run: |
+          git config user.name "Project Elixir Bot"
+          git config user.email "bot@projectelixiros.com"
+          git add assets/svg/ README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "[CLI] assets: Auto-regenerate Expressive SVGs from config/release.json"
+            git push origin json
+          else
+            echo "SVGs already up to date."
+          fi

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="192" viewBox="0 0 960 192" role="img" aria-label="Elixir Updater">
+  <defs>
+    <clipPath id="hClip"><rect x="2" y="2" width="956" height="188" rx="28" /></clipPath>
+    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCF7F1"/><stop offset="100%" stop-color="#F7EEE6"/>
+    </linearGradient>
+    <linearGradient id="bOut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE8D0"/><stop offset="100%" stop-color="#F8D8B8"/>
+    </linearGradient>
+    <linearGradient id="bIn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAD9B4"/><stop offset="100%" stop-color="#F4C796"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#hClip)">
+    <rect x="2" y="2" width="956" height="188" rx="28" fill="url(#hBg)" />
+    <ellipse cx="890" cy="182" rx="86" ry="50" fill="#DDF3E6" opacity="0.88" />
+    <rect x="652" y="120" width="84" height="36" rx="18" fill="#E6ECFB" opacity="0.86" />
+    <rect x="888" y="26" width="26" height="26" rx="8" fill="#CFE2FF" opacity="0.95" />
+    <path d="M706 28 C706 42 712 48 726 48 C712 48 706 54 706 68 C706 54 700 48 686 48 C700 48 706 42 706 28 Z" fill="#C9EED8" />
+    <g transform="translate(808, 96)">
+      <g fill="url(#bOut)">
+        <circle cx="0" cy="-48" r="19"/><circle cx="24" cy="-41.5" r="19"/><circle cx="41.5" cy="-24" r="19"/>
+        <circle cx="48" cy="0" r="19"/><circle cx="41.5" cy="24" r="19"/><circle cx="24" cy="41.5" r="19"/>
+        <circle cx="0" cy="48" r="19"/><circle cx="-24" cy="41.5" r="19"/><circle cx="-41.5" cy="24" r="19"/>
+        <circle cx="-48" cy="0" r="19"/><circle cx="-41.5" cy="-24" r="19"/><circle cx="-24" cy="-41.5" r="19"/>
+        <circle cx="0" cy="0" r="45"/>
+      </g>
+      <g fill="url(#bIn)">
+        <circle cx="0" cy="-32" r="14"/><circle cx="22.6" cy="-22.6" r="14"/><circle cx="32" cy="0" r="14"/>
+        <circle cx="22.6" cy="22.6" r="14"/><circle cx="0" cy="32" r="14"/><circle cx="-22.6" cy="22.6" r="14"/>
+        <circle cx="-32" cy="0" r="14"/><circle cx="-22.6" cy="-22.6" r="14"/><circle cx="0" cy="0" r="31"/>
+      </g>
+      <g transform="translate(-21, -21) scale(1.75)"><path d="M21 12a9 9 0 1 1-2.64-6.36" fill="none" stroke="#4A2B11" stroke-width="2.2" stroke-linecap="round"/><path d="M21 4v5h-5" fill="none" stroke="#4A2B11" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </g>
+  </g>
+  <rect x="2" y="2" width="956" height="188" rx="28" fill="none" stroke="#E7DDD3" stroke-width="1.5" />
+
+  <rect x="40" y="24" width="222" height="22" rx="11" fill="#F5DFC4" />
+  <text x="151.0" y="38.8" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" fill="#6D431E">OTA &amp; INTEGRITY · ANDROID 17</text>
+
+  <text x="40" y="88" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.6" fill="#181615">Elixir Updater</text>
+  <text x="40" y="117" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#57504C">Seamless Android 17 OTA updates, live changelogs &amp; 1-tap Play Integrity sync.</text>
+
+  <rect x="40" y="138" width="119.2" height="28" rx="14" fill="#F8DEC0" />
+  <text x="99.6" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#5D3816">Seamless OTA</text>
+
+  <rect x="169.2" y="138" width="142.0" height="28" rx="14" fill="#D5E4FF" />
+  <text x="240.2" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3E72">Elixir Recovery</text>
+
+  <rect x="321.2" y="138" width="134.4" height="28" rx="14" fill="#CEEFDA" />
+  <text x="388.4" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#184C2C">Play Integrity</text>
+</svg>

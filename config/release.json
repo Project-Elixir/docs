@@ -1,0 +1,52 @@
+{
+  "elixir_version": "7.0",
+  "android_version": "17",
+  "android_word": "seventeen",
+  "codename": "Cinnamon Bun",
+  "branch": "cb",
+  "upi_id": "dwarmachine24@oksbi",
+  "website_url": "https://projectelixiros.com",
+  "download_url": "https://projectelixiros.com/download",
+  "team_url": "https://projectelixiros.com/team",
+  "changelog_url": "https://projectelixiros.com/changelog",
+  "docs_url": "https://projectelixiros.com/documentation",
+  "donate_url": "https://projectelixiros.com/donate",
+  "patreon_url": "https://www.patreon.com/ProjectElixir",
+  "gallery_url": "https://projectelixiros.com/gallery",
+  "telegram_updates": "https://t.me/Elixir_Updates",
+  "telegram_support": "https://t.me/Elixir_Discussion",
+  "maintainer_form_url": "https://docs.google.com/forms/d/1eme8i0nXFNpv2fEfbskoANIwLUGy4KcYXssluWv6obE",
+  "branch_history": [
+    {
+      "android": "12",
+      "version": "v2.0",
+      "branch": "snow"
+    },
+    {
+      "android": "13",
+      "version": "v3.0",
+      "branch": "Tiramisu"
+    },
+    {
+      "android": "14",
+      "version": "v4.0",
+      "branch": "UNO"
+    },
+    {
+      "android": "15",
+      "version": "v5.0",
+      "branch": "vany"
+    },
+    {
+      "android": "16",
+      "version": "v6.0",
+      "branch": "bkl"
+    },
+    {
+      "android": "17",
+      "version": "v7.0",
+      "branch": "cb"
+    }
+  ],
+  "copyright_start_year": 2021
+}

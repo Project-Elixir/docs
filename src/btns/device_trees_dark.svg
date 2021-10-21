@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 44" width="218" height="44" role="img" aria-label="Device Trees / Vendor">
+  <rect x="1" y="1" width="216" height="42" rx="21" ry="21" fill="#1A2738" stroke="#314969" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#204D85" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#D3E4FF" d="M9.4,16.6L4.8,12L9.4,7.4L8,6L2,12L8,18L9.4,16.6ZM14.6,16.6L19.2,12L14.6,7.4L16,6L22,12L16,18L14.6,16.6Z" />
+  </g>
+  <text x="126.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#D3E4FF">Device Trees / Vendor</text>
+</svg>

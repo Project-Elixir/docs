@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 44" width="140" height="44" role="img" aria-label="AxionOS">
+  <rect x="1" y="1" width="138" height="42" rx="21" ry="21" fill="#EFE7FA" stroke="#D8C7F0" stroke-width="1.4" />
+  <circle cx="22" cy="22" r="14" fill="#DECFF8" />
+  <g transform="translate(13.6,13.6) scale(0.70)">
+    <path fill="#381E72" d="M12,2L14.2,8.8L21,11L14.2,13.2L12,20L9.8,13.2L3,11L9.8,8.8L12,2Z" />
+  </g>
+  <text x="87.0" y="27" text-anchor="middle" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="600" fill="#381E72">AxionOS</text>
+</svg>

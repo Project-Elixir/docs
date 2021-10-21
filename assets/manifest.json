@@ -1,0 +1,122 @@
+{
+  "brand": "Project Elixir",
+  "release": "v7.0 (Android 17 Cinnamon Bun)",
+  "repository": "Project-Elixir/docs",
+  "branch": "json",
+  "banners": [
+    {
+      "title": "Project Elixir v7.0 Grand Release (Warm Expressive)",
+      "usage": "Telegram & Social Release Banner (Primary)",
+      "path": "assets/banners/release_banner_v7_warm_16x9.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/release_banner_v7_warm_16x9.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "title": "Project Elixir v7.0 Grand Release (Dark Obsidian)",
+      "usage": "Telegram & Social Release Banner (Dark Alt)",
+      "path": "assets/banners/release_banner_v7_dark_16x9.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/release_banner_v7_dark_16x9.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "title": "Patreon Cover Banner",
+      "usage": "Patreon Page Cover (4:1)",
+      "path": "assets/banners/patreon_cover_4x1.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/patreon_cover_4x1.png",
+      "width": 2400,
+      "height": 600
+    },
+    {
+      "title": "Buy Me a Coffee Cover Banner",
+      "usage": "Buy Me a Coffee Page Cover (4:1)",
+      "path": "assets/banners/buymeacoffee_cover_4x1.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/buymeacoffee_cover_4x1.png",
+      "width": 2400,
+      "height": 600
+    },
+    {
+      "title": "Maintainership Form Header (Light Mode)",
+      "usage": "Google Docs / Google Forms Light Header (4:1)",
+      "path": "assets/banners/maintainership_form_light_4x1.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/maintainership_form_light_4x1.png",
+      "width": 2400,
+      "height": 600
+    },
+    {
+      "title": "Maintainership Form Header (Dark Mode)",
+      "usage": "Dark Header / GitHub README Banner (4:1)",
+      "path": "assets/banners/maintainership_form_dark_4x1.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/maintainership_form_dark_4x1.png",
+      "width": 2400,
+      "height": 600
+    }
+  ],
+  "logos": [
+    {
+      "title": "GitHub Organization (Project-Elixir)",
+      "usage": "Main GitHub Org Avatar",
+      "path": "assets/logos/github_org_project_elixir.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/logos/github_org_project_elixir.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "title": "Device GitHub Organization (ProjectElixir-Devices)",
+      "usage": "Devices GitHub Org Avatar",
+      "path": "assets/logos/github_org_devices.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/logos/github_org_devices.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "title": "Telegram Updates Channel",
+      "usage": "Telegram Official Channel Avatar",
+      "path": "assets/logos/telegram_updates_channel.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/logos/telegram_updates_channel.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "title": "Telegram Community Group",
+      "usage": "Telegram Support & Discussion Group Avatar",
+      "path": "assets/logos/telegram_community_group.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/logos/telegram_community_group.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "title": "Telegram Maintainers Chat",
+      "usage": "Maintainers Private Chat Avatar",
+      "path": "assets/logos/telegram_maintainers_chat.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/logos/telegram_maintainers_chat.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "title": "Telegram Off-Topic Group",
+      "usage": "Off-Topic Community Group Avatar",
+      "path": "assets/logos/telegram_offtopic_group.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/logos/telegram_offtopic_group.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "title": "Jenkins CI Telegram Channel",
+      "usage": "Jenkins Build Updates Channel Avatar",
+      "path": "assets/logos/telegram_jenkins_ci.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/logos/telegram_jenkins_ci.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "title": "Elixir Bot Logo",
+      "usage": "Telegram / Automation Bot Avatar",
+      "path": "assets/logos/elixir_bot_logo.png",
+      "raw_url": "https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/logos/elixir_bot_logo.png",
+      "width": 1024,
+      "height": 1024
+    }
+  ]
+}
