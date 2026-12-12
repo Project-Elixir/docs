@@ -9,11 +9,7 @@
 <br/>
 
 <div align="center">
-
-[![Monthly Downloads](https://img.shields.io/sourceforge/dm/project-elixir.svg?style=flat-square&color=6750A4&labelColor=2B2438)](https://projectelixiros.com/download)
-[![Total Downloads](https://img.shields.io/sourceforge/dt/project-elixir.svg?style=flat-square&color=2B6E52&labelColor=1D2E27)](https://projectelixiros.com/download)
-![Views](https://komarev.com/ghpvc/?username=Project-Elixir&style=flat-square&color=B85334)
-
+  <a href="https://projectelixiros.com/download"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_monthly_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_monthly_light.svg" /><img alt="Monthly Downloads" src="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_monthly_light.svg" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://projectelixiros.com/download"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_total_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_total_light.svg" /><img alt="Total Downloads" src="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_total_light.svg" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Project-Elixir"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_views_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_views_light.svg" /><img alt="Profile Views" src="https://raw.githubusercontent.com/Project-Elixir/docs/json/src/btns/stat_views_light.svg" height="40" /></picture></a>
 </div>
 
 ---
