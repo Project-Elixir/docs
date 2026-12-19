@@ -25,7 +25,7 @@
 
     <!-- Brand Signature & Copyright -->
     <text x="154" y="76" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="26" font-weight="800" letter-spacing="-0.4" fill="#241612">Project Elixir · Android 17</text>
-    <text x="154" y="108" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="15.5" font-weight="500" fill="#5E433B">Copyright © 2021–2027 Project Elixir · Crafted for Pure Simplicity</text>
+    <text x="154" y="108" font-family="'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="15.5" font-weight="500" fill="#5E433B">Copyright © 2021–2026 Project Elixir · Crafted for Pure Simplicity</text>
 
     <!-- Warm Tonal Pills (Amber + Terracotta + Emerald Clover) -->
     <rect x="742" y="65" width="154" height="38" rx="19" fill="#FFE0B5" />

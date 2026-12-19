@@ -19,7 +19,7 @@ Usage:
   python3 scripts/sync_elixir_ecosystem.py --sync-all --no-git
 """
 from pathlib import Path
-from xml.s.sutils import escape
+from xml.sax.saxutils import escape
 from datetime import datetime, timezone
 import argparse
 import json
@@ -168,10 +168,10 @@ def build_slim_hero_svg(kicker: str, title: str, subtitle: str, chips: tuple[str
     s_esc = escape(subtitle)
     c1, c2, c3 = (escape(c) for c in chips)
 
-    kicker_w = m(132, len(kicker) * 7 + 26)
-    w1 = m(106, len(chips[0]) * 7.6 + 28)
-    w2 = m(106, len(chips[1]) * 7.6 + 28)
-    w3 = m(98, len(chips[2]) * 7.6 + 28)
+    kicker_w = max(132, len(kicker) * 7 + 26)
+    w1 = max(106, len(chips[0]) * 7.6 + 28)
+    w2 = max(106, len(chips[1]) * 7.6 + 28)
+    w3 = max(98, len(chips[2]) * 7.6 + 28)
     x1 = 40
     x2 = x1 + w1 + 10
     x3 = x2 + w2 + 10
