@@ -35,18 +35,18 @@
   </g>
   <rect x="2" y="2" width="956" height="188" rx="28" fill="none" stroke="#E7DDD3" stroke-width="1.5" />
 
-  <rect x="40" y="24" width="230" height="22" rx="11" fill="#F5DFC4" />
-  <text x="155" y="38.8" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" fill="#6D431E">THEMES &amp; OVERLAYS · ANDROID 17</text>
+  <rect x="40" y="24" width="201" height="22" rx="11" fill="#F5DFC4" />
+  <text x="140.5" y="38.8" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" fill="#6D431E">THEMES &amp; SDK · ANDROID 17</text>
 
   <text x="40" y="88" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.6" fill="#181615">Vendor Extras</text>
-  <text x="40" y="117" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#57504C">Curated Expressive fonts, icon packs, volume themes &amp; BCR prebuilts for v7.0.</text>
+  <text x="40" y="117" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#57504C">Curated Expressive fonts, icon packs,  blur SDK &amp; BCR prebuilts for v7.0.</text>
 
   <rect x="40" y="138" width="119.2" height="28" rx="14" fill="#F8DEC0" />
   <text x="99.6" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#5D3816">Elixir Fonts</text>
 
-  <rect x="169.2" y="138" width="122.0" height="28" rx="14" fill="#D5E4FF" />
-  <text x="230.2" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3E72">BCR &amp; Overlays</text>
+  <rect x="169.2" y="138" width="106.0" height="28" rx="14" fill="#D5E4FF" />
+  <text x="222.2" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3E72"> Blur SDK</text>
 
-  <rect x="301.2" y="138" width="104.0" height="28" rx="14" fill="#CEEFDA" />
-  <text x="353.2" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#184C2C">Icon Packs</text>
+  <rect x="285.2" y="138" width="104.0" height="28" rx="14" fill="#CEEFDA" />
+  <text x="337.2" y="156" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#184C2C">Icon Packs</text>
 </svg>
